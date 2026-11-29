@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Préparer, conserver et congeler des choux</title>
+
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="../../polices/polices.css">
+    <link rel="stylesheet" href="../../mobile.css">
+
+    <link rel="manifest" href="../../../manifest.json">
+    <meta name="theme-color" content="#5a4a3c">
+    <link rel="icon" href="../../../icones/favicon.ico">
+    <link rel="apple-touch-icon" href="../../../icones/apple-touch-icon.png">
+    <script src="../../../installer.js" defer></script>
+
+    <style>
+        /* ---- Mise en page générale ---- */
+        body {
+            margin: 0;
+            padding: 2rem 1rem 3rem;
+            background: #f6f1ea;
+            color: #3b3128;
+            line-height: 1.65;
+            font-size: 1.05rem;
+        }
+
+        /* Colonne centrée : changez max-width pour élargir ou rétrécir */
+        .page {
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+
+        /* ---- Titre ---- */
+        .titre {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .titre h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            color: #5a4a3c;
+        }
+        .titre h1::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            margin: 0.8rem auto 0;
+            background: #c9a46b;
+            border-radius: 2px;
+        }
+
+        /* ---- Introduction ---- */
+        .intro {
+            background: #fff;
+            border-left: 4px solid #c9a46b;
+            padding: 1rem 1.25rem;
+            border-radius: 6px;
+            margin: 0 0 2rem;
+            font-style: italic;
+        }
+
+        /* ---- Cartes ---- */
+        .section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(90, 74, 60, 0.08);
+            margin-bottom: 1.75rem;
+            overflow: hidden;
+        }
+        .section h2 {
+            margin: 0;
+            padding: 0.8rem 1.25rem;
+            background: #5a4a3c;
+            color: #fff;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+        .bloc {
+            padding: 1rem 1.25rem 1.25rem;
+        }
+        .bloc + .bloc {
+            border-top: 1px solid #eee4d6;
+        }
+        .bloc h3 {
+            margin: 0 0 0.4rem;
+            font-size: 1.6rem;
+            color: #8a5a2b;
+        }
+        .bloc p {
+            margin: 0 0 0.7rem;
+        }
+        .bloc p:last-child {
+            margin-bottom: 0;
+        }
+        .chapeau {
+            font-weight: 600;
+            color: #5a4a3c;
+        }
+
+        /* Listes numérotées (étapes) */
+        .liste {
+            margin: 0 0 0.8rem;
+            padding-left: 1.4rem;
+        }
+        .liste li {
+            margin-bottom: 0.35rem;
+        }
+        .liste li::marker {
+            color: #c9a46b;
+            font-weight: 700;
+        }
+
+        /* Encadrés */
+        .astuce {
+            background: #faf5ee;
+            border-left: 4px solid #c9a46b;
+            border-radius: 6px;
+            padding: 0.8rem 1rem;
+        }
+        .astuce strong {
+            color: #5a4a3c;
+        }
+        .regle {
+            background: #fbeee8;
+            border-left: 4px solid #b5543c;
+            border-radius: 6px;
+            padding: 0.8rem 1rem;
+        }
+        .regle strong {
+            color: #b5543c;
+        }
+
+        /* Étiquette « Recommandé » */
+        .badge {
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 0.5rem;
+            padding: 0.1rem 0.6rem;
+            border-radius: 999px;
+            background: #c9a46b;
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 600;
+            font-family: inherit;
+        }
+
+        /* ---- Bouton retour ---- */
+        .retour {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .retour img {
+            height: 40px;
+            transition: transform 0.2s;
+        }
+        .retour a:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Supprime le cadre hérité des autres feuilles de style */
+        body, .page, .titre, .contenu {
+            border: none !important;
+            outline: none !important;
+        }
+
+        /* ---- Petits écrans ---- */
+        @media (max-width: 500px) {
+            body { padding: 1.25rem 0.75rem 2rem; font-size: 1rem; }
+            .bloc, .section h2, .intro { padding-left: 1rem; padding-right: 1rem; }
+            .bloc h3 { font-size: 1.35rem; }
+        }
+    </style>
+</head>
+
+<body>
+<div class="page">
+
+    <header class="titre">
+        <h1>Préparer, conserver et congeler des choux</h1>
+    </header>
+
+    <main class="contenu">
+
+        <p class="intro">
+            Préparer des choux salés à l'avance (pour des gougères, des choux apéritifs garnis
+            ou des craquelins salés) demande une méthode rigoureuse pour éviter qu'ils ne
+            ramollissent, car l'humidité est l'ennemi juré de la pâte à choux.
+        </p>
+
+        <!-- ===== 1. Préparation et cuisson ===== -->
+        <section class="section">
+            <h2>1. La méthode infaillible pour la préparation et la cuisson</h2>
+
+            <div class="bloc">
+                <h3>Le séchage de la panade</h3>
+                <p>
+                    Après avoir incorporé la farine sur le feu, veillez à bien dessécher la panade
+                    (la pâte avant les œufs) pendant 1 à 2 minutes en remuant vigoureusement.
+                    Cela permet d'évaporer un maximum d'eau.
+                </p>
+            </div>
+
+            <div class="bloc">
+                <h3>L'utilisation d'un craquelin</h3>
+                <p>
+                    Pour des choux parfaits qui gardent du croustillant, ajoutez un disque de
+                    craquelin salé (mélange de beurre, farine et parmesan ou sel) sur chaque chou
+                    avant la cuisson. Il protège la coque et donne une texture idéale.
+                </p>
+            </div>
+
+            <div class="bloc">
+                <h3>Le séchage après cuisson</h3>
+                <p class="chapeau">Le secret anti-ramollissement</p>
+                <p class="astuce">
+                    Une fois cuits, <strong>n'éteignez pas le four brutalement</strong>.
+                    Entrouvrez la porte du four (bloquez-la avec une cuillère en bois) et laissez
+                    vos choux y sécher pendant 15 à 20 minutes four éteint. Cela permet d'évacuer
+                    toute l'humidité résiduelle.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 2. Conservation ===== -->
+        <section class="section">
+            <h2>2. Comment conserver les choux (sans congélation)</h2>
+
+            <div class="bloc">
+                <p class="chapeau">Si vous les préparez 24 à 48 heures à l'avance :</p>
+            </div>
+
+            <div class="bloc">
+                <h3>Vides et non garnis</h3>
+                <p>
+                    Laissez-les refroidir totalement sur une grille (jamais dans un récipient fermé
+                    pour éviter la condensation). Conservez-les ensuite dans une boîte hermétique
+                    en fer ou en plastique à température ambiante.
+                </p>
+            </div>
+
+            <div class="bloc">
+                <h3>Le coup de jeune avant service</h3>
+                <p>
+                    Avant de les garnir, passez vos choux vides 3 à 5 minutes dans un four
+                    préchauffé à 150 °C. Ils retrouveront tout leur croustillant comme s'ils
+                    sortaient du four.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 3. Congélation ===== -->
+        <section class="section">
+            <h2>3. Comment congeler et décongeler sans qu'ils ramollissent</h2>
+
+            <div class="bloc">
+                <p class="regle">
+                    <strong>La règle d'or : ne congelez jamais des choux déjà garnis</strong>,
+                    car la garniture (crème, fromage frais, mousseline) va détremper la pâte
+                    en fondant.
+                </p>
+            </div>
+
+            <div class="bloc">
+                <h3>Option A : congeler les choux crus</h3>
+                <p class="chapeau">Poussée de cuisson directe</p>
+                <ol class="liste">
+                    <li>Dressez vos choux sur une plaque recouverte de papier cuisson.</li>
+                    <li>Placez la plaque entière au congélateur pendant 2 heures (surgélation à cœur).</li>
+                    <li>Transférez les choux durcis dans un sac de congélation.</li>
+                </ol>
+                <p class="astuce">
+                    <strong>Pour la cuisson :</strong> inutile de décongeler. Enfournez-les
+                    directement congelés en prolongeant un peu le temps de cuisson habituel
+                    (ajoutez 3 à 5 minutes à la même température).
+                </p>
+            </div>
+
+            <div class="bloc">
+                <h3>Option B : congeler les choux cuits <span class="badge">Recommandé</span></h3>
+                <ol class="liste">
+                    <li>Laissez vos choux cuits (et idéalement séchés en fin de cuisson) refroidir complètement.</li>
+                    <li>Placez-les dans une boîte hermétique ou un sachet congélateur en évitant de les tasser pour ne pas les écraser.</li>
+                </ol>
+                <p class="astuce">
+                    <strong>Pour la décongélation :</strong> sortez-les du congélateur et
+                    laissez-les à température ambiante pendant 15 minutes. Passez-les ensuite
+                    5 minutes dans un four chaud à 150 °C pour éliminer l'humidité de la
+                    congélation et raviver leur croustillant. Laissez-les totalement refroidir
+                    avant de les garnir.
+                </p>
+            </div>
+        </section>
+
+        <nav class="retour">
+            <a href="../choux.html" title="Retour aux recettes de choux">
+                <img class="img0" src="retour_recette.png" alt="Retour aux recettes">
+            </a>
+        </nav>
+
+    </main>
+</div>
+</body>
+</html>

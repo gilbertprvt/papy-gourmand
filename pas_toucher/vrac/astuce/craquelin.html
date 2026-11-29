@@ -1,74 +1,232 @@
-<!DOC<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="style3.css" href="style.css"type="text/css"/>
-        <title> craquelin</title>
-        <link rel="stylesheet" href="../../polices/polices.css">
-        <link rel="stylesheet" href="../../mobile.css">
-    </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Craquelin</title>
 
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="../../polices/polices.css">
+    <link rel="stylesheet" href="../../mobile.css">
 
+    <link rel="manifest" href="../../../manifest.json">
+    <meta name="theme-color" content="#5a4a3c">
+    <link rel="icon" href="../../../icones/favicon.ico">
+    <link rel="apple-touch-icon" href="../../../icones/apple-touch-icon.png">
+    <script src="../../../installer.js" defer></script>
+
+    <style>
+        /* ---- Mise en page générale ---- */
+        body {
+            margin: 0;
+            padding: 2rem 1rem 3rem;
+            background: #f6f1ea;
+            color: #3b3128;
+            line-height: 1.65;
+            font-size: 1.05rem;
+        }
+
+        /* Colonne centrée : changez max-width pour élargir ou rétrécir */
+        .page {
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+
+        /* ---- Titre ---- */
+        .titre {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .titre h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            color: #5a4a3c;
+        }
+        .titre h1::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            margin: 0.8rem auto 0;
+            background: #c9a46b;
+            border-radius: 2px;
+        }
+
+        /* ---- Cartes ---- */
+        .section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(90, 74, 60, 0.08);
+            margin-bottom: 1.75rem;
+            overflow: hidden;
+        }
+        .section h2 {
+            margin: 0;
+            padding: 0.8rem 1.25rem;
+            background: #5a4a3c;
+            color: #fff;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+        .bloc {
+            padding: 1rem 1.25rem 1.25rem;
+        }
+        .bloc + .bloc {
+            border-top: 1px solid #eee4d6;
+        }
+        .bloc h3 {
+            margin: 0 0 0.4rem;
+            font-size: 1.6rem;
+            color: #8a5a2b;
+        }
+        .bloc p {
+            margin: 0 0 0.7rem;
+        }
+        .bloc p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Listes numérotées (avantages, étapes) */
+        .liste {
+            margin: 0 0 0.8rem;
+            padding-left: 1.4rem;
+        }
+        .liste li {
+            margin-bottom: 0.35rem;
+        }
+        .liste li::marker {
+            color: #c9a46b;
+            font-weight: 700;
+        }
+
+        /* Ingrédients */
+        .ingredients {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .ingredients li {
+            flex: 1 1 180px;
+            background: #faf5ee;
+            border: 1px solid #eee4d6;
+            border-radius: 8px;
+            padding: 0.7rem 1rem;
+            text-align: center;
+        }
+        .ingredients strong {
+            display: block;
+            font-size: 1.3rem;
+            color: #5a4a3c;
+        }
+
+        /* Encadré conseil */
+        .astuce {
+            background: #faf5ee;
+            border-left: 4px solid #c9a46b;
+            border-radius: 6px;
+            padding: 0.8rem 1rem;
+            font-style: italic;
+        }
+
+        /* ---- Bouton retour ---- */
+        .retour {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .retour img {
+            height: 40px;
+            transition: transform 0.2s;
+        }
+        .retour a:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Supprime le cadre hérité des autres feuilles de style */
+        body, .page, .titre, .contenu {
+            border: none !important;
+            outline: none !important;
+        }
+
+        /* ---- Petits écrans ---- */
+        @media (max-width: 500px) {
+            body { padding: 1.25rem 0.75rem 2rem; font-size: 1rem; }
+            .bloc, .section h2 { padding-left: 1rem; padding-right: 1rem; }
+            .bloc h3 { font-size: 1.35rem; }
+        }
+    </style>
+</head>
 
 <body>
+<div class="page">
 
+    <header class="titre">
+        <h1>Comment réaliser le craquelin</h1>
+    </header>
 
+    <main class="contenu">
 
-       <div class="titre">
+        <section class="section">
+            <h2>Le craquelin, c'est quoi ?</h2>
 
-     <table  class="t1">
-     
-<tr> <h1> Comment réaliser le craquelin </h1> </tr>
+            <div class="bloc">
+                <p>
+                    Le craquelin est une pâte à base de beurre, sucre et farine, qu'on pose
+                    par-dessus la pièce de pâte à choux avant la cuisson. Il a deux gros avantages :
+                </p>
+                <ol class="liste">
+                    <li>Un développement uniforme : la pâte à choux ne craque pas et gonfle davantage.</li>
+                    <li>Un croustillant vraiment agréable en bouche.</li>
+                </ol>
+            </div>
 
-     </table>
+            <div class="bloc">
+                <h3>Bon à savoir</h3>
+                <p>
+                    On a peu de chances de rater ses choux avec un craquelin. C'est en revanche
+                    un coût et un temps supplémentaires, et cela change l'aspect des choux.
+                </p>
+                <p class="astuce">
+                    Avec un craquelin, la pièce de pâte à choux se développe davantage : pensez-y
+                    au moment du pochage.
+                </p>
+            </div>
+        </section>
 
+        <section class="section">
+            <h2>La recette</h2>
+
+            <div class="bloc">
+                <h3>Ingrédients</h3>
+                <ul class="ingredients">
+                    <li><strong>40 g</strong> de beurre mou</li>
+                    <li><strong>50 g</strong> de cassonade</li>
+                    <li><strong>50 g</strong> de farine T55</li>
+                </ul>
+            </div>
+
+            <div class="bloc">
+                <h3>Préparation</h3>
+                <ol class="liste">
+                    <li>Travaillez le beurre pommade avec la cassonade.</li>
+                    <li>Ajoutez la farine et mélangez jusqu'à obtenir une pâte homogène.</li>
+                    <li>Étalez la pâte entre deux feuilles de papier cuisson, sur environ 2 mm d'épaisseur.</li>
+                    <li>Bloquez le craquelin au froid, idéalement au congélateur.</li>
+                    <li>Une fois les choux pochés, découpez des disques de craquelin de la même taille à l'aide d'un emporte-pièce.</li>
+                    <li>Disposez-les sur les choux en appuyant très légèrement.</li>
+                </ol>
+            </div>
+        </section>
+
+        <nav class="retour">
+            <a href="../choux.html" title="Retour aux recettes de choux">
+                <img class="img0" src="retour_recette.png" alt="Retour aux recettes">
+            </a>
+        </nav>
+
+    </main>
 </div>
-
-
-<table  class="t1">
-
-<tr><td>
-
-
-
-
-
-
-      <h3 > Le craquelin c'est quoi?</h3>
-
-
-<p> Le craquelin est une pâte à base de beurre, sucre et farine, qu’on va poser par-dessus notre pièce de pâte à choux avant la cuisson. Et ça a deux gros avantages : <br>
-
-1) Un développement uniforme, une pâte à choux qui ne craque pas et gonfle plus <br> 
-2) Apporte un croustillant vraiment cool en bouche</p>
-
-<p> On a peu de chance de louper les choux avec un craquelin. Mais, c’est aussi un coût supplémentaire, du temps supplémentaire et ça change l’aspect.<br>
-Si l'on met un craquelin, alors la pièce de pâte à choux va davantage se développer. </p>
-
-
-<h3> La recette  </h3>
-
-<p> La recette, elle est très simple :<br>
-    1) 40g de beurre mou<br>
-    2) 50g de cassonade<br>
-3) 50g de farine T55 </p>
-
-<p> Travaillez le beurre pommade avec la cassonade, ajoutez la farine et étale la pâte entre deux feuilles de papier cuisson sur environ 2mm. <br>
-    Bloquez le craquelin au froid (idéalement au congélateur), et une fois les pièces de pâte à choux pochées, découpez des disques de craquelin de la même taille à l’aide d’un emporte-pièce, et disposez-les dessus en appuyant très légèrement.
-
-
-</td></tr>
-
-
-
-<p class="img"><tr><th colspan="4"><a href="../choux.html"> <img class="img0" src="retour_recette.png" height="40" border="0" alt="Cliquer ici" title="Cliquer ici"></a></th></tr></p>
-
-
-
-  </table>
-   </div>
-    </body>
-
-
+</body>
 </html>

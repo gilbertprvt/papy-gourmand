@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Garnitures sucrées</title>
+
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="../../polices/polices.css">
+    <link rel="stylesheet" href="../../mobile.css">
+
+    <link rel="manifest" href="../../../manifest.json">
+    <meta name="theme-color" content="#5a4a3c">
+    <link rel="icon" href="../../../icones/favicon.ico">
+    <link rel="apple-touch-icon" href="../../../icones/apple-touch-icon.png">
+    <script src="../../../installer.js" defer></script>
+
+    <style>
+        /* ---- Mise en page générale ---- */
+        body {
+            margin: 0;
+            padding: 2rem 1rem 3rem;
+            background: #f6f1ea;
+            color: #3b3128;
+            line-height: 1.65;
+            font-size: 1.05rem;
+        }
+
+        /* Colonne centrée : changez max-width pour élargir ou rétrécir */
+        .page {
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+
+        /* ---- Titre ---- */
+        .titre {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .titre h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            color: #5a4a3c;
+        }
+        .titre h1::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            margin: 0.8rem auto 0;
+            background: #c9a46b;
+            border-radius: 2px;
+        }
+
+        /* ---- Introduction ---- */
+        .intro {
+            background: #fff;
+            border-left: 4px solid #c9a46b;
+            padding: 1rem 1.25rem;
+            border-radius: 6px;
+            margin: 0 0 2rem;
+            font-style: italic;
+        }
+
+        /* ---- Cartes : une par type de crème ---- */
+        .section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(90, 74, 60, 0.08);
+            margin-bottom: 1.75rem;
+            overflow: hidden;
+        }
+        .section h2 {
+            margin: 0;
+            padding: 0.8rem 1.25rem;
+            background: #5a4a3c;
+            color: #fff;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .creme {
+            padding: 1rem 1.25rem 1.25rem;
+        }
+        .creme h3 {
+            margin: 0;
+            font-size: 1.6rem;
+            color: #8a5a2b;
+        }
+        .composition {
+            margin: 0 0 0.9rem;
+            font-size: 0.92rem;
+            color: #8c7b6a;
+        }
+
+        /* Lignes « Texture / Tenue / Idéale pour » */
+        .details {
+            margin: 0;
+        }
+        .details div {
+            padding: 0.6rem 0;
+            border-top: 1px solid #eee4d6;
+        }
+        .details dt {
+            font-weight: 600;
+            color: #5a4a3c;
+        }
+        .details dd {
+            margin: 0.15rem 0 0;
+        }
+
+        /* ---- Bouton retour ---- */
+        .retour {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .retour img {
+            height: 40px;
+            transition: transform 0.2s;
+        }
+        .retour a:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Supprime le cadre hérité des autres feuilles de style */
+        body, .page, .titre, .contenu {
+            border: none !important;
+            outline: none !important;
+        }
+
+        /* ---- Petits écrans ---- */
+        @media (max-width: 500px) {
+            body { padding: 1.25rem 0.75rem 2rem; font-size: 1rem; }
+            .creme, .section h2, .intro { padding-left: 1rem; padding-right: 1rem; }
+            .creme h3 { font-size: 1.35rem; }
+        }
+    </style>
+</head>
+
+<body>
+<div class="page">
+
+    <header class="titre">
+        <h1>Les garnitures pour choux sucrés</h1>
+    </header>
+
+    <main class="contenu">
+
+        <p class="intro">
+            Le choix idéal dépend avant tout de l'équilibre recherché entre gourmandise,
+            légèreté et tenue à la découpe. La crème diplomate reste la référence absolue
+            en pâtisserie pour allier saveur et aérien, tandis que la pâtissière et la
+            chantilly répondent à des envies plus tranchées.
+        </p>
+
+        <section class="section">
+            <h2>Crème diplomate</h2>
+            <div class="creme">
+                <h3>Diplomate</h3>
+                <p class="composition">Pâtissière + crème fouettée + gélatine</p>
+                <dl class="details">
+                    <div>
+                        <dt>Texture et goût</dt>
+                        <dd>Mousseuse, légère en bouche tout en gardant un goût riche de vanille.</dd>
+                    </div>
+                    <div>
+                        <dt>Tenue et conservation</dt>
+                        <dd>Excellente tenue grâce à la gélatine ; ne détrempe pas le chou rapidement.</dd>
+                    </div>
+                    <div>
+                        <dt>Idéale pour…</dt>
+                        <dd>Les choux craquelin, les religieuses et les pièces montées modernes.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Crème pâtissière</h2>
+            <div class="creme">
+                <h3>Pâtissière</h3>
+                <p class="composition">Lait, œufs, sucre, fécule</p>
+                <dl class="details">
+                    <div>
+                        <dt>Texture et goût</dt>
+                        <dd>Dense, onctueuse et très gourmande.</dd>
+                    </div>
+                    <div>
+                        <dt>Tenue et conservation</dt>
+                        <dd>Très stable à température ambiante, mais alourdit le chou après quelques heures.</dd>
+                    </div>
+                    <div>
+                        <dt>Idéale pour…</dt>
+                        <dd>Les éclairs classiques, les choux généreux et les parfums intenses (chocolat, praliné, café).</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Chantilly / Mascarpone</h2>
+            <div class="creme">
+                <h3>Chantilly mascarpone</h3>
+                <p class="composition">Crème liquide montée, souvent serrée au mascarpone</p>
+                <dl class="details">
+                    <div>
+                        <dt>Texture et goût</dt>
+                        <dd>Ultra-aérienne, lactée et peu sucrée.</dd>
+                    </div>
+                    <div>
+                        <dt>Tenue et conservation</dt>
+                        <dd>Fragile : une chantilly simple retombe vite et ramollit la pâte. L'ajout de 20 à 30 % de mascarpone est indispensable pour la fixer.</dd>
+                    </div>
+                    <div>
+                        <dt>Idéale pour…</dt>
+                        <dd>Les profiteroles minute, les choux aux fruits rouges ou en duo avec une autre crème.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <nav class="retour">
+            <a href="../choux.html" title="Retour aux recettes de choux">
+                <img class="img0" src="retour_recette.png" alt="Retour aux recettes">
+            </a>
+        </nav>
+
+    </main>
+</div>
+</body>
+</html>
