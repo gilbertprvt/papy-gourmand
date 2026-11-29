@@ -180,3 +180,20 @@ h3 {
     color: black;
   }
 }
+
+
+.contenu {
+    margin: 0 200px;          /* marge à gauche et à droite (5 % de la largeur) */
+}
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+}
+
+.tableau th,
+.tableau td {
+    padding: 10px 15px;    /* de l'air à l'intérieur des cellules */
+    vertical-align: top;
+}
